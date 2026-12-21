@@ -1,6 +1,6 @@
 {
   "username": "ukyamyam",
-  "generated_at": "2026-12-20T09:28:49+00:00",
+  "generated_at": "2026-12-21T10:43:54+00:00",
   "scope": {
     "included": "public repositories owned by the user",
     "excluded": [
@@ -16,7 +16,7 @@
       "source": "GitHub REST API /languages (GitHub Linguist)",
       "aggregation": "sum bytes by language across selected repositories",
       "unit": "bytes",
-      "period": "repository default branches as observed at 2026-12-20T09:28:49+00:00"
+      "period": "repository default branches as observed at 2026-12-21T10:43:54+00:00"
     },
     "layers": {
       "unit": "repositories",
@@ -41,8 +41,8 @@
     "commits": {
       "source": "GitHub REST API /commits with author=username",
       "aggregation": "weekly counts, oldest to newest",
-      "start": "2025-12-22",
-      "end": "2026-12-20",
+      "start": "2025-12-29",
+      "end": "2026-12-21",
       "weeks": 52,
       "timezone": "UTC"
     }
@@ -163,7 +163,6 @@
     "Full Stack": 2
   },
   "weekly_commits": {
-    "2025-12-22": 0,
     "2025-12-29": 1,
     "2026-01-05": 0,
     "2026-01-12": 0,
@@ -214,6 +213,7 @@
     "2026-11-23": 0,
     "2026-11-30": 0,
     "2026-12-07": 0,
-    "2026-12-14": 0
+    "2026-12-14": 0,
+    "2026-12-21": 0
   }
 }
